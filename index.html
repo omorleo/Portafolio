@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oriinails | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <a href="index.html"><img src="./img/logo.jpg" alt="Oriinails Logo" class="logo-img"></a>
+        </div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#trabajos">Trabajos</a></li>
+            <li><a href="#precios">Costos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <div class="hero-content">
+            <h1>Oriana Morleo</h1>
+            <p class="tagline">Nail Artist • Manicurista</p>
+            <a href="https://wa.me" class="btn-rosa">Reservar Turno</a>
+            <div class="header-social">
+                <a href="https://instagram.com" target="_blank" class="insta-link"> @oriiinails_ </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="sobre-mi">
+        <div class="container sobre-mi-grid">
+            <div class="sobre-mi-texto">
+                <h2>Sobre mí</h2>
+                <p>Soy <strong>Oriana</strong> y hace más de un año me dedico al mundo de las uñas. Mi formación técnica me permite ser súper detallista en cada servicio.</p>
+                <p>Me especializo en <strong>Esmaltado Semipermanente, Kapping Gel y Soft Gel</strong>. Recientemente incorporé <strong>Esculpidas en Acrílico</strong> para brindarte un servicio completo y de tendencia.</p>
+                <div class="stats">
+                    <div class="stat-item"><strong>1+</strong><span>Año Exp.</span></div>
+                    <div class="stat-item"><strong>100%</strong><span>Detallista</span></div>
+                </div>
+            </div>
+            <div class="sobre-mi-img">
+                <img src="./img/logo.jpg" alt="Oriinails Logo" class="img-logo-simple">
+            </div>
+        </div>
+    </section>
+
+    <section id="trabajos">
+        <h2>Mis Trabajos</h2>
+        <div class="galeria">
+            <div class="trabajo-card"><img src="./img/img5.jpg" alt="Uñas"><div class="desc-trabajo">Esculpidas en Acrílico</div></div>
+            <div class="trabajo-card"><img src="./img/img1.jpg" alt="Uñas"><div class="desc-trabajo">Kapping Gel</div></div>
+            <div class="trabajo-card"><img src="./img/img7.jpg" alt="Uñas"><div class="desc-trabajo">Sistema Soft Gel</div></div>
+            <div class="trabajo-card"><img src="./img/img8.jpg" alt="Uñas"><div class="desc-trabajo">Semipermanente</div></div>
+            <div class="trabajo-card"><img src="./img/img6.jpg" alt="Uñas"><div class="desc-trabajo">Nail Art</div></div>
+            <div class="trabajo-card"><img src="./img/img3.jpg" alt="Uñas"><div class="desc-trabajo">Esmaltado</div></div>
+        </div>
+    </section>
+
+    <section id="precios">
+        <h2>Lista de Precios</h2>
+        <div class="precios-container">
+            <div class="sector">
+                <h3>Sistemas</h3>
+                <br>
+                <ul>
+                    <li>Semipermanente <span>$10.000</span></li>
+                    <li>Kapping Gel <span>$12.000</span></li>
+                    <li>Soft Gel <span>$15.000</span></li>
+                    <li>Esculpidas <span>$18.000</span></li>
+                </ul>
+            </div>
+            <div class="sector">
+                <h3>Retiros</h3>
+                <br>
+                <ul>
+                    <li>Semi <span>$2.000</span></li>
+                    <li>Capping <span>$3.000</span></li>
+                    <li>Soft <span>$4.000</span></li>
+                    <li>Esculpidas <span>$6.000</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="calc-box">
+            <h3>Calculadora de Diseño</h3>
+            <p style="margin-bottom: 20px; font-size: 0.9rem;">Sumá decoración por unidad o set, para tener una idea:</p>
+            <div class="calc-options">
+                <div class="calc-item">
+                    <span>Francesita (+$300 u.)</span>
+                    <div class="controls">
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('francesita', -1)">-</button>
+                        <span id="qty-francesita">0</span>
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('francesita', 1)">+</button>
+                    </div>
+                </div>
+                <div class="calc-item">
+                    <span>Nail Art (+$300 u.)</span>
+                    <div class="controls">
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('basico', -1)">-</button>
+                        <span id="qty-basico">0</span>
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('basico', 1)">+</button>
+                    </div>
+                </div>
+                <div class="calc-item">
+                    <span>Cristales (+$200 u.)</span>
+                    <div class="controls">
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('cristales', -1)">-</button>
+                        <span id="qty-cristales">0</span>
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('cristales', 1)">+</button>
+                    </div>
+                </div>
+                <div class="calc-item">
+                    <span>Baby Boomer (+$200 u.)</span>
+                    <div class="controls">
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('babyboomer', -1)">-</button>
+                        <span id="qty-babyboomer">0</span>
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('babyboomer', 1)">+</button>
+                    </div>
+                </div>
+                <div class="calc-item">
+                    <span>Polvos/Efectos (+$200 u.)</span>
+                    <div class="controls">
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('efectos', -1)">-</button>
+                        <span id="qty-efectos">0</span>
+                        <button type="button" class="btn-qty" onclick="cambiarCantidad('efectos', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="total-area">
+                <h3>Total Adicional: <span id="total-deco">$0</span></h3>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h3>Contactame</h3>
+        <div class="redes">
+            <a href="https://instagram.com" target="_blank">Instagram: @oriiinails_</a>
+            <a href="mailto:orianamorleo@gmail.com">Gmail: orianamorleo@gmail.com</a>
+            <a href="https://wa.me" target="_blank">WhatsApp: 11 3607-7493</a>
+        </div>
+    </footer>
+
+    <script>
+        const precios = {
+            francesita: 300,
+            basico: 300,
+            cristales: 200,
+            babyboomer: 200,
+            efectos: 200
+        };
+
+        let seleccion = {
+            francesita: 0,
+            basico: 0,
+            cristales: 0,
+            babyboomer: 0,
+            efectos: 0
+        };
+
+        function cambiarCantidad(item, valor) {
+            // Límite de 0 a 10 uñas para todos los items
+            seleccion[item] = Math.max(0, Math.min(10, seleccion[item] + valor));
+
+            // Actualizar número en el HTML
+            document.getElementById('qty-' + item).innerText = seleccion[item];
+
+            // Calcular Total
+            let total = 0;
+            for (let clave in seleccion) {
+                total += seleccion[clave] * precios[clave];
+            }
+
+            // Mostrar Total
+            document.getElementById('total-deco').innerText = '$' + total.toLocaleString();
+        }
+    </script>
+</body>
+</html>
